@@ -3,7 +3,7 @@ Welcome to the DAV-Base-de-Conocimiento-Peoplesoft wiki!
 
 # Compras
 ## Pedidos
-[INC1319892_Solución.docx](https://github.com/user-attachments/files/19918296/INC1319892_Solucion.docx)
+### Cierre de Pedidos
 # Contratos
 # Cuentas por Pagar
 # Contabilidad General
