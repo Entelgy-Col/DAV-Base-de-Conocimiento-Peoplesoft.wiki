@@ -3,7 +3,6 @@ Welcome to the DAV-Base-de-Conocimiento-Peoplesoft wiki!
 
 # Compras
 ## Pedidos
-### Presupuesto 
 [005_Presupuesto_Inexistente_Orden de Pedido.docx](https://github.com/user-attachments/files/19981786/005_Presupuesto_Inexistente_Orden.de.Pedido.docx)
 
 # Contratos
